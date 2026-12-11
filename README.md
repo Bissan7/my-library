@@ -4,7 +4,7 @@ A simple web app to keep track of the books and movies you want to read or watch
 
 Built with plain HTML, CSS and JavaScript (no libraries), with a dark cinema look.
 
-## Live demo 
+## Live demo https://bissan7.github.io/my-library/
 
 ## Features
 

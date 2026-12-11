@@ -4,10 +4,7 @@ A simple web app to keep track of the books and movies you want to read or watch
 
 Built with plain HTML, CSS and JavaScript (no libraries), with a dark cinema look.
 
-## Live demo
-
-Add your link here after publishing, for example:
-`https://your-username.github.io/my-library/`
+## Live demo 
 
 ## Features
 

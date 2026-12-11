@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My library</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>My library</h1>
+
+  <!-- Add a new book or movie -->
+  <div class="add-form">
+    <input type="text" placeholder="Enter the title of the movie or book" id="title-input" aria-label="Title">
+    <select id="type">
+      <option value="book">Book</option>
+      <option value="movie">Movie</option>
+    </select>
+    <button id="add-btn">Add</button>
+  </div>
+
+  <!-- The two lists. The ul elements are filled by render() in script.js -->
+  <div id="lists">
+    <section>
+      <h2>To do</h2>
+
+      <!-- Filter buttons: script.js reads data-filter -->
+      <div class="toolbar">
+        <button data-filter="all">All</button>
+        <button data-filter="book">Book</button>
+        <button data-filter="movie">Movie</button>
+      </div>
+
+      <input type="text" placeholder="Search by title" id="search" aria-label="Search">
+      <ul id="list"></ul>
+    </section>
+
+    <section>
+      <h2>Completed</h2>
+      <ul id="completed-list"></ul>
+    </section>
+  </div>
+
+  <!-- Trash: the panel is hidden until the button is clicked -->
+  <button id="trash-btn">Trash (0)</button>
+  <div hidden id="trash-panel">
+    <h2>Trash</h2>
+    <p>Items in the trash are permanently deleted after 10 days.</p>
+    <ul id="trash-list"></ul>
+  </div>
+</body>
+</html>
